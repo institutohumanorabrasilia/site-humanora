@@ -1,4 +1,4 @@
-# Painel de publicação (Decap CMS) — Instituto Humanora Brasília
+# Painel de publicação (Sveltia CMS, compatível com Decap) — Instituto Humanora Brasília
 # Depois de criar o repositório no GitHub, troque a linha "repo" abaixo
 # pelo seu usuário e nome do repositório, por exemplo: institutohumanora/site
 backend:
