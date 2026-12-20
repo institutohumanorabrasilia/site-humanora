@@ -13,8 +13,8 @@ backend:
     deleteMedia: 'Remove imagem: {{path}}'
 
 locale: pt
-site_url: https://www.institutohumanora.org.br
-display_url: https://www.institutohumanora.org.br
+site_url: https://site-humanora.netlify.app
+display_url: https://site-humanora.netlify.app
 logo_url: /assets/logo.svg
 
 media_folder: assets/noticias
@@ -66,7 +66,7 @@ collections:
         label: Redes sociais e endereço do site
         file: content/configuracoes.json
         fields:
-          - { label: Endereço do site, name: site_url, widget: string, hint: 'Ex.: https://www.institutohumanora.org.br' }
+          - { label: Endereço do site, name: site_url, widget: string, hint: 'Ex.: https://site-humanora.netlify.app' }
           - { label: Instagram, name: instagram, widget: string, required: false, hint: 'Link completo. Ex.: https://www.instagram.com/institutohumanora' }
           - { label: Facebook, name: facebook, widget: string, required: false }
           - { label: YouTube, name: youtube, widget: string, required: false }
