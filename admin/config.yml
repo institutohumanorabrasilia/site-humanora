@@ -1,0 +1,74 @@
+# Painel de publicação (Decap CMS) — Instituto Humanora Brasília
+# Depois de criar o repositório no GitHub, troque a linha "repo" abaixo
+# pelo seu usuário e nome do repositório, por exemplo: institutohumanora/site
+backend:
+  name: github
+  repo: institutohumanorabrasilia/site-humanora
+  branch: main
+  commit_messages:
+    create: 'Nova notícia: {{slug}}'
+    update: 'Atualiza notícia: {{slug}}'
+    delete: 'Remove notícia: {{slug}}'
+    uploadMedia: 'Envia imagem: {{path}}'
+    deleteMedia: 'Remove imagem: {{path}}'
+
+locale: pt
+site_url: https://www.institutohumanora.org.br
+display_url: https://www.institutohumanora.org.br
+logo_url: /assets/logo.svg
+
+media_folder: assets/noticias
+public_folder: /assets/noticias
+
+collections:
+  - name: noticias
+    label: Notícias
+    label_singular: Notícia
+    description: Cada notícia publicada aparece na página Notícias e, as mais recentes, na página inicial.
+    folder: content/noticias
+    create: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    sortable_fields: ['data', 'titulo', 'categoria']
+    view_filters:
+      - { label: Rascunhos, field: rascunho, pattern: true }
+    summary: '{{titulo}} · {{categoria}} · {{data | date(''DD/MM/YYYY'')}}'
+    fields:
+      - { label: Título, name: titulo, widget: string, hint: 'Ex.: Instituto realiza oficina de capacitação em Samambaia' }
+      - { label: Data, name: data, widget: datetime, date_format: 'DD/MM/YYYY', time_format: false, format: 'YYYY-MM-DD', picker_utc: true }
+      - label: Categoria
+        name: categoria
+        widget: select
+        default: Institucional
+        options: ['Institucional', 'Eventos', 'Projetos', 'Parcerias', 'Cursos e capacitações', 'Comunidade', 'Imprensa']
+      - { label: Resumo, name: resumo, widget: text, hint: 'Uma ou duas frases. Aparece na lista de notícias e quando o link é compartilhado no WhatsApp.' }
+      - { label: Foto principal, name: imagem, widget: image, required: false, hint: 'Prefira fotos na horizontal. Pode usar a mesma foto do Instagram.' }
+      - { label: Descrição da foto (acessibilidade), name: descricao_imagem, widget: string, required: false, hint: 'Descreva a foto para pessoas com deficiência visual. Ex.: Participantes reunidos na sala da oficina.' }
+      - { label: Legenda da foto, name: legenda_imagem, widget: string, required: false }
+      - { label: Texto da notícia, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image] }
+      - label: Galeria de fotos
+        name: galeria
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.legenda}}'
+        fields:
+          - { label: Foto, name: imagem, widget: image }
+          - { label: Legenda, name: legenda, widget: string, required: false }
+      - { label: Link da publicação no Instagram, name: instagram, widget: string, required: false, hint: 'Opcional. Cole aqui o link do post (ex.: https://www.instagram.com/p/...).' }
+      - { label: Destacar na página inicial, name: destaque, widget: boolean, default: false, required: false, hint: 'A notícia marcada aparece em destaque no topo da seção de notícias da página inicial. Se nenhuma estiver marcada, aparece a mais recente.' }
+      - { label: Salvar como rascunho (não publicar ainda), name: rascunho, widget: boolean, default: false, required: false }
+
+  - name: configuracoes
+    label: Configurações do site
+    editor: { preview: false }
+    files:
+      - name: redes
+        label: Redes sociais e endereço do site
+        file: content/configuracoes.json
+        fields:
+          - { label: Endereço do site, name: site_url, widget: string, hint: 'Ex.: https://www.institutohumanora.org.br' }
+          - { label: Instagram, name: instagram, widget: string, required: false, hint: 'Link completo. Ex.: https://www.instagram.com/institutohumanora' }
+          - { label: Facebook, name: facebook, widget: string, required: false }
+          - { label: YouTube, name: youtube, widget: string, required: false }
+          - { label: LinkedIn, name: linkedin, widget: string, required: false }
+          - { label: WhatsApp (só números com DDD), name: whatsapp, widget: string, required: false, hint: 'Ex.: 5561999999999' }

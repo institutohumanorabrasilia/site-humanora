@@ -7,7 +7,7 @@ Tudo gratuito. Você vai precisar de um e-mail.
 1. **Crie uma conta no GitHub** em https://github.com/signup (é onde o site fica guardado).
 2. **Crie um repositório**: no GitHub, clique em **New repository**, nome `site-humanora`, marque **Private** e clique em **Create repository**.
 3. **Envie os arquivos**: na página do repositório, clique em **uploading an existing file** e arraste **todo o conteúdo** da pasta do site (não a pasta em si, e sem as pastas `node_modules` e `_site`, se existirem). Clique em **Commit changes**.
-4. **Ajuste o painel**: no GitHub, abra `admin/config.yml`, clique no lápis e troque `USUARIO-GITHUB/site-humanora` pelo seu usuário e nome do repositório (ex.: `titi-humanora/site-humanora`). Salve (**Commit changes**).
+4. **Painel**: o arquivo `admin/config.yml` já aponta para `institutohumanorabrasilia/site-humanora`. Se você usar outro nome de repositório, troque ali.
 5. **Crie uma conta no Netlify** em https://app.netlify.com/signup usando **Sign up with GitHub**.
 6. No Netlify: **Add new site → Import an existing project → GitHub** e escolha `site-humanora`. Não mude nada e clique em **Deploy**. Em 1 ou 2 minutos o site está no ar num endereço tipo `nome.netlify.app`.
 7. **Libere o login do painel**: no Netlify, abra o site → **Site configuration → Access & security → OAuth → Install provider → GitHub**. Para preencher, crie um "OAuth App" no GitHub em https://github.com/settings/developers → **New OAuth App**:
