@@ -3,15 +3,11 @@ titulo: Encontro "Meu Futuro" leva empreendedorismo e entrega cestas básicas a 
 data: 2026-11-22
 categoria: Projetos
 resumo: O encontro do Trilhas de Vida no Jardim Céu Azul tratou de projetos, escolhas e propósito, contou com um empresário falando sobre mecânica e empreendedorismo digital e terminou com a entrega de cestas básicas.
-imagem: /assets/noticias/capa-22-nov.jpg
-descricao_imagem: Jovens com camisetas do projeto escrevendo em mesas durante a oficina, sob um galpão coberto.
+imagem: /assets/noticias/22-nov-entrega-cestas.jpg
+descricao_imagem: Participantes, voluntárias e equipe do projeto com as cestas básicas entregues às famílias.
 destaque: false
 rascunho: false
 galeria:
-  - imagem: /assets/noticias/22-nov-entrega-cestas.jpg
-    legenda: Participantes, voluntárias e equipe do projeto com as cestas básicas entregues às famílias.
-  - imagem: /assets/noticias/22-nov-oficina.jpg
-    legenda: Jovens durante as atividades da trilha "Meu Futuro".
   - imagem: /assets/noticias/flyer-meu-futuro-22-nov.jpg
     legenda: Convite do encontro.
 ---
