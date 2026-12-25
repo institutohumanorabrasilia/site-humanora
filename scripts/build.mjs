@@ -106,7 +106,7 @@ const socialButtons = () => {
 function articlePage(n, all, shell) {
   const P = '../';
   const url = `${SITE_URL}/noticias/${n.slug}.html`;
-  const ogImg = abs(n.image) || `${SITE_URL}/assets/hero-humanora-brasilia.jpg`;
+  const ogImg = abs(n.image) || `${SITE_URL}/assets/hero-humanora-geracoes.jpg`;
   const desc = n.summary || n.text.replace(/[#*_>\[\]()!`-]/g, '').replace(/\s+/g, ' ').slice(0, 160);
   const related = all.filter(x => x.slug !== n.slug).sort((a, b) => (b.category === n.category) - (a.category === n.category) || b.date - a.date).slice(0, 3);
   const gallery = n.gallery.length ? `<h2>Galeria de fotos</h2><div class="gallery">${n.gallery.map(g =>

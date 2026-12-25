@@ -3,8 +3,8 @@ titulo: Instituto Humanora Brasília lança seu site institucional
 data: 2026-12-20
 categoria: Institucional
 resumo: O novo site reúne informações sobre o Instituto, suas frentes de atuação, documentos institucionais e um canal para propostas de parceria.
-imagem: /assets/noticias/lancamento-site.jpg
-descricao_imagem: Silhuetas de pessoas de diferentes idades caminhando de mãos dadas diante de Brasília ao entardecer.
+imagem: /assets/noticias/lancamento-site-geracoes.jpg
+descricao_imagem: Silhuetas de pessoas de diferentes idades de mãos dadas, entre elas uma idosa e um idoso em cadeira de rodas, diante de Brasília ao entardecer.
 legenda_imagem: ""
 instagram: ""
 destaque: false
