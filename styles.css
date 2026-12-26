@@ -270,3 +270,11 @@ body{font-size:16px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLe
 @media(max-width:560px){.topline,.topline-inner{height:auto;min-height:30px}.topline-inner{padding:5px 28px;line-height:1.35}}
 /* Abertura: foto à direita, sem ficar atrás do texto */
 @media(min-width:821px){.hero-v8-photo{width:60%}.hero-v8-bg{background:linear-gradient(90deg,#fff 0,#fff 40%,rgba(255,255,255,0) 47%)}.hero-v8-copy p{max-width:min(440px,33vw)}.hero-v8-copy{width:36%}}
+/* Montagem da família: enquadramento por largura de tela e link de créditos */
+@media(max-width:1250px){.hero-v8{background:#fff}}
+.hero-v8-photo img{object-position:100% 100%}
+.hero-v8-credit{position:absolute;z-index:5;right:14px;top:10px;font-size:11px;line-height:1.4;color:#fff;text-decoration:none;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.hero-v8-credit:hover,.hero-v8-credit:focus-visible{text-decoration:underline}
+@media(min-width:821px) and (max-width:1250px){.hero-v8-photo{top:auto;bottom:24px;height:auto;aspect-ratio:1760/1240;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}.hero-v8-credit{top:auto;bottom:62px;right:110px}}
+@media(max-width:820px){.hero-carousel .hero-v8{min-height:820px}.hero-v8-bg{background:none}.hero-v8-photo{height:44vw;bottom:30px}.hero-v8-credit{top:auto;bottom:calc(30px + 44vw - 26px)}}
+@media(max-width:560px){.hero-carousel .hero-v8{min-height:860px}.hero-v8-photo{bottom:46px;height:72vw}.hero-v8-credit{bottom:calc(46px + 72vw - 26px)}}
