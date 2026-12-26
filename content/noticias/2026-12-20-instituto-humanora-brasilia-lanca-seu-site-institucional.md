@@ -3,9 +3,9 @@ titulo: Instituto Humanora Brasília lança seu site institucional
 data: 2026-12-20
 categoria: Institucional
 resumo: O novo site reúne informações sobre o Instituto, suas frentes de atuação, documentos institucionais e um canal para propostas de parceria.
-imagem: /assets/noticias/lancamento-site-nascer-do-sol.jpg
-descricao_imagem: Família de várias gerações, de costas e de mãos dadas, vendo o sol nascer sobre o Congresso Nacional, em Brasília.
-legenda_imagem: ""
+imagem: /assets/noticias/lancamento-site-ponte-jk.jpg
+descricao_imagem: Lago Paranoá, em Brasília, com pessoas em um píer e a Ponte JK ao fundo.
+legenda_imagem: "Lago Paranoá e Ponte JK, em Brasília. Foto: Igor Augusto / Unsplash."
 instagram: ""
 destaque: false
 rascunho: false
